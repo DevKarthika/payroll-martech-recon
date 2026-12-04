@@ -16,7 +16,7 @@ The repository ships a static dashboard at [`docs/index.html`](docs/index.html).
 1. Open the repository on GitHub, then go to **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to *Deploy from a branch*.
 3. Set **Branch** to **`main`** and the folder to **`/docs`**, then click **Save**.
-4. After about a minute the dashboard is live at `https://<your-github-username>.github.io/payroll-martech-recon/`.
+4. After about a minute the dashboard is live at (https://devkarthika.github.io/payroll-martech-recon/)
 
 You can also open `docs/index.html` straight from disk (`file://`). Every run of the pipeline embeds a snapshot of the data in the page, so it works without a web server. The header badge shows whether the page is reading the live JSON or the embedded snapshot.
 
